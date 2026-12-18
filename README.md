@@ -21,8 +21,8 @@ sources. Derived values are flagged DERIVED; observed values win.
 | Rust | ood | packages/ood-rs |
 | C#/.NET | OOD | packages/ood-dotnet |
 
-Notebooks: packages/ood-notebooks. Catalog snapshots are published with
-checksums (CSV.gz / Parquet) and cited by DOI when minted.
+Notebooks: packages/ood-notebooks. Catalog snapshot 2026-12-17 (779,254 rows): https://doi.org/10.5281/zenodo.25399593
+(concept DOI for all versions: 10.5281/zenodo.25399592), CC-BY-4.0, Parquet + checksums.
 
 ## License
 Code: MIT. Catalog snapshots: CC-BY — cite OOD and the per-row sources.

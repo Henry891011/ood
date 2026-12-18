@@ -1,0 +1,7 @@
+name = "OOD"
+uuid = "a1b2c3d4-0000-4000-8000-000000000001"
+version = "0.1.0"
+authors = ["OOD Project"]
+
+[compat]
+julia = "1.9"

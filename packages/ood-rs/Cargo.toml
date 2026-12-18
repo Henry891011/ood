@@ -1,0 +1,12 @@
+[package]
+name = "ood"
+version = "0.1.0"
+edition = "2021"
+description = "Rust crate for the Observed Objects Database (OOD): catalog, sky math, telescope control"
+license = "MIT"
+authors = ["OOD Project <henryiscool8910@gmail.com>"]
+homepage = "https://infillslab.data.blog"
+keywords = ["astronomy","catalog","telescope"]
+categories = ["science"]
+
+[dependencies]

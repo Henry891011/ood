@@ -1,0 +1,14 @@
+Package: ood
+Type: Package
+Title: Observed Objects Database (OOD) Catalog, Sky Math, and Telescope Control
+Version: 0.1.0
+Author: OOD Project
+Maintainer: OOD Project <henryiscool8910@gmail.com>
+Description: Load OOD catalog exports, search by category/magnitude/cone,
+    compute Alt/Az for a site and time, build LX200 telescope commands,
+    and emit ASTERIA observation requests (pending_review; telescope data
+    never overwrites catalog values).
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.0
+URL: https://infillslab.data.blog

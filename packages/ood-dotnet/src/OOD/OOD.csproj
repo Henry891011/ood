@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>OOD</PackageId>
+    <Version>0.1.0</Version>
+    <Description>C# package for the Observed Objects Database (OOD): catalog, sky math, telescope control (LX200 + ASCOM Alpaca).</Description>
+    <Nullable>enable</Nullable>
+    <Authors>OOD Project</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://infillslab.data.blog</PackageProjectUrl>
+    <PackageTags>astronomy;catalog;telescope;ood</PackageTags>
+  </PropertyGroup>
+</Project>

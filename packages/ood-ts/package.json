@@ -1,0 +1,29 @@
+{
+  "description": "TypeScript client for the Observed Objects Database (OOD): catalog, sky math, telescope control",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "name": "@ood/client",
+  "scripts": {
+    "example": "node examples/main.ts",
+    "test": "node test/test.ts"
+  },
+  "type": "module",
+  "types": "src/index.ts",
+  "version": "0.1.0",
+  "author": "OOD Project <henryiscool8910@gmail.com>",
+  "homepage": "https://infillslab.data.blog",
+  "keywords": [
+    "astronomy",
+    "catalog",
+    "telescope",
+    "ood"
+  ],
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

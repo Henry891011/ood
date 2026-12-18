@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+src/oodpy/__init__.py
+src/oodpy/catalog.py
+src/oodpy/research.py
+src/oodpy/sky.py
+src/oodpy/telescope.py
+src/oodpy.egg-info/PKG-INFO
+src/oodpy.egg-info/SOURCES.txt
+src/oodpy.egg-info/dependency_links.txt
+src/oodpy.egg-info/requires.txt
+src/oodpy.egg-info/top_level.txt
+tests/test_oodpy.py

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oodpy"
+version = "0.1.0"
+authors = [{name = "OOD Project", email = "henryiscool8910@gmail.com"}]
+license = {text = "MIT"}
+keywords = ["astronomy","catalog","telescope","ood"]
+description = "Python package for the Observed Objects Database (OOD): catalog, sky math, telescope control"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas"]
+astro = ["astropy", "astroquery"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://infillslab.data.blog"

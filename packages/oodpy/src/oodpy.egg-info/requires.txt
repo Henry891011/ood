@@ -1,0 +1,7 @@
+
+[astro]
+astropy
+astroquery
+
+[pandas]
+pandas

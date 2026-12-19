@@ -2,7 +2,7 @@
   "description": "TypeScript client for the Observed Objects Database (OOD): catalog, sky math, telescope control",
   "license": "MIT",
   "main": "src/index.ts",
-  "name": "@ood/client",
+  "name": "ood-client",
   "scripts": {
     "example": "node examples/main.ts",
     "test": "node test/test.ts"

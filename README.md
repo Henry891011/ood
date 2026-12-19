@@ -9,6 +9,10 @@ sources. Derived values are flagged DERIVED; observed values win.
 - Blog: https://infillslab.data.blog
 - YouTube: OOD Astronomy (@OODAstronomy)
 - Contact: henryiscool8910@gmail.com
+- Live API: https://ood-api.henryiscool8910.workers.dev (read-only; `/v1/health` reports `partial: true` while the multi-day catalog load completes — results cover rows loaded so far)
+- Catalog snapshot DOI: https://doi.org/10.5281/zenodo.25399593
+- Python package: https://pypi.org/project/oodpy/ (`pip install oodpy`)
+- TypeScript package: https://www.npmjs.com/package/ood-client (`npm install ood-client`)
 
 ## Packages
 | Language | Package | Path |
@@ -17,7 +21,7 @@ sources. Derived values are flagged DERIVED; observed values win.
 | R | ood | packages/ood-r |
 | C++ | ood-cpp | packages/ood-cpp |
 | Julia | OOD.jl | packages/ood-julia |
-| TypeScript | @ood/client | packages/ood-ts |
+| TypeScript | ood-client | packages/ood-ts |
 | Rust | ood | packages/ood-rs |
 | C#/.NET | OOD | packages/ood-dotnet |
 

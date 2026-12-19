@@ -4,9 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oodpy"
-version = "0.1.0"
+version = "0.1.1"
 authors = [{name = "OOD Project", email = "henryiscool8910@gmail.com"}]
 license = {text = "MIT"}
+readme = "README.md"
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Astronomy",
+]
 keywords = ["astronomy","catalog","telescope","ood"]
 description = "Python package for the Observed Objects Database (OOD): catalog, sky math, telescope control"
 requires-python = ">=3.9"
@@ -21,3 +29,6 @@ where = ["src"]
 
 [project.urls]
 Homepage = "https://infillslab.data.blog"
+Repository = "https://github.com/Henry891011/ood"
+"Catalog DOI" = "https://doi.org/10.5281/zenodo.25399593"
+API = "https://ood-api.henryiscool8910.workers.dev"

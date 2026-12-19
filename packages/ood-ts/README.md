@@ -1,11 +1,11 @@
-# @ood/client
+# ood-client
 
 TypeScript package for the **Observed Objects Database (OOD)** — catalog,
 sky math, telescope control. No dependencies; runs in Node and browsers
 (catalog CSV parsing is pure; file loading is Node-only).
 
 ```ts
-import { Catalog, lx200, makeRequest, isUp } from "@ood/client";
+import { Catalog, lx200, makeRequest, isUp } from "ood-client";
 const cat = Catalog.loadCsv("catalog.csv");
 const sedna = cat.find("90377 Sedna")!;
 console.log(sedna.source);           // every row names its source
